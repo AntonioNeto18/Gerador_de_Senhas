@@ -1,5 +1,6 @@
 import { useState } from "react"
 import Header from "./components/Header"
+import Footer from "./components/Footer"
 
 function App() {
 
@@ -37,8 +38,8 @@ function App() {
     <section className="bg-slate-800 h-screen">
       <Header />
       <main className="flex justify-center items-center py-10 h-10/12 w-full">
-        <section className="relative w-3/5 h-fit pb-5 border border-white rounded-2xl">
-          <div className="w-full h-full absolute top-0 left-0 bg-white opacity-10 blur-3xl rounded-2xl"></div>
+        <section className="relative md:w-3/5 h-fit pb-5 md:border border-white rounded-2xl">
+          
 
           <form
             onSubmit={(e) => {
@@ -109,6 +110,7 @@ function App() {
           </div>
         </section>
       </main>
+      <Footer />
     </section>
   )
 }
