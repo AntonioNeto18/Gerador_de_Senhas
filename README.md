@@ -1,16 +1,42 @@
-# React + Vite
+# Gerador de Senhas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bem-vindo ao projeto **Gerador de Senhas**. Esta é uma aplicação web desenvolvida para criar senhas aleatórias e seguras, auxiliando na segurança digital dos usuários.
 
-Currently, two official plugins are available:
+## 📋 Sobre o Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O objetivo deste projeto é fornecer uma interface simples e eficiente para gerar senhas fortes. Com base na estrutura do projeto, ele é uma Single Page Application (SPA) moderna.
 
-## React Compiler
+## 🚀 Funcionalidades Principais
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Embora as funcionalidades exatas dependam da implementação específica, um gerador de senhas típico inclui:
 
-## Expanding the ESLint configuration
+*   Geração de senhas aleatórias com alta entropia.
+*   Opções para personalizar o comprimento da senha.
+*   Opções para incluir ou excluir:
+    *   Letras Maiúsculas
+    *   Letras Minúsculas
+    *   Números
+    *   Caracteres Especiais (Símbolos)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias Utilizadas
+
+As seguintes tecnologias foram usadas no projeto:
+
+*   **[React](https://react.dev/)**: Biblioteca JavaScript para construção da interface de usuário.
+*   **TailwindCss**: Biblioteca usada para estilização CSS.
+*   **Node.js & NPM**: Gerenciamento de dependências e scripts de execução.
+
+## 📦 Como Executar
+
+Para rodar este projeto localmente em sua máquina:
+
+1.  Certifique-se de ter o **Node.js** instalado.
+2.  Abra o terminal na pasta do projeto.
+3.  Instale as dependências:
+    ```bash
+    npm install
+    ```
+4.  Inicie o servidor de desenvolvimento:
+    ```bash
+    npm run dev
+    ```
