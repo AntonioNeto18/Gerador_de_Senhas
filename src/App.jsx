@@ -1,10 +1,11 @@
+import Header from "./components/Header"
+
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-      
-    </>
+    <section className="bg-slate-800 min-h-screen">
+      <Header />
+    </section>
   )
 }
 
